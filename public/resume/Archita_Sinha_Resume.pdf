@@ -1,0 +1,211 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 3143 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 54 748 Tm
+(ARCHITA SINHA) Tj
+/F1 11 Tf
+1 0 0 1 54 724 Tm
+(Backend Developer | Golang Engineer | Microservices Specialist) Tj
+/F1 9 Tf
+1 0 0 1 54 709 Tm
+(Email: architasinhasarv@gmail.com  |  Phone: [Phone Placeholder]  |  Location: India) Tj
+/F1 9 Tf
+1 0 0 1 54 697 Tm
+(Availability: Open to remote opportunities and relocation  |  LinkedIn: [Placeholder]  |  GitHub: [Placeholder]) Tj
+ET
+0.75 w 0.8 0.82 0.86 RG 54 691 m 558 691 l S
+BT
+/F2 11 Tf
+1 0 0 1 54 675 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 10 Tf
+1 0 0 1 54 660 Tm
+(Backend Developer with 4+ years of professional experience designing, developing and) Tj
+/F1 10 Tf
+1 0 0 1 54 647 Tm
+(maintaining scalable backend applications, microservices, REST APIs and GraphQL services.) Tj
+/F1 10 Tf
+1 0 0 1 54 631 Tm
+(Strong expertise in Golang, PostgreSQL, MySQL and MongoDB, with additional experience in) Tj
+/F1 10 Tf
+1 0 0 1 54 618 Tm
+(Node.js, Python and AI-powered applications.) Tj
+/F1 10 Tf
+1 0 0 1 54 602 Tm
+(Experienced in developing enterprise applications across e-commerce, healthcare,) Tj
+/F1 10 Tf
+1 0 0 1 54 589 Tm
+(cybersecurity, financial management and education technology domains.) Tj
+/F1 10 Tf
+1 0 0 1 54 573 Tm
+(Passionate about building reliable, maintainable and high-performance backend systems,) Tj
+/F1 10 Tf
+1 0 0 1 54 560 Tm
+(integrating complex business workflows and solving challenging engineering problems.) Tj
+ET
+0.75 w 0.8 0.82 0.86 RG 54 550 m 558 550 l S
+BT
+/F2 11 Tf
+1 0 0 1 54 534 Tm
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 54 519 Tm
+(Programming: Golang, JavaScript, Python, Node.js) Tj
+/F1 10 Tf
+1 0 0 1 54 506 Tm
+(Backend: Gin, GQLGen, Express.js, REST API, GraphQL) Tj
+/F1 10 Tf
+1 0 0 1 54 493 Tm
+(Databases: PostgreSQL, MySQL, MongoDB, Redis) Tj
+/F1 10 Tf
+1 0 0 1 54 480 Tm
+(Architecture: Microservices, RBAC, JWT Authentication, Distributed Systems, Database Design, Background Processing) Tj
+/F1 10 Tf
+1 0 0 1 54 467 Tm
+(DevOps: Git, GitHub, Docker, Azure, Argo CD, SonarQube) Tj
+/F1 10 Tf
+1 0 0 1 54 454 Tm
+(AI: Ollama, Vector Databases, Semantic Search, Prompt Engineering, Basic AI/ML) Tj
+/F1 10 Tf
+1 0 0 1 54 441 Tm
+(Tools: Postman, JIRA, Slack, Microsoft Teams) Tj
+ET
+0.75 w 0.8 0.82 0.86 RG 54 431 m 558 431 l S
+BT
+/F2 11 Tf
+1 0 0 1 54 415 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 54 400 Tm
+(NEXTZENMINDS PVT LTD  -  Backend Developer - Golang \(Kolkata, India\)) Tj
+/F1 9 Tf
+1 0 0 1 54 387 Tm
+(October 2024 - Present) Tj
+/F1 10 Tf
+1 0 0 1 54 375 Tm
+(- Backend application development and Golang-based REST API development) Tj
+/F1 10 Tf
+1 0 0 1 54 362 Tm
+(- Database operations, microservices, and scheduled background jobs) Tj
+/F1 10 Tf
+1 0 0 1 54 349 Tm
+(- Service integrations, backend optimization, and application reliability) Tj
+/F1 10 Tf
+1 0 0 1 54 336 Tm
+(- Projects: BrainStake Accounting Management, eSchools Management, AMAI Online Learning Platform) Tj
+/F2 10 Tf
+1 0 0 1 54 320 Tm
+(CBNITS  -  Backend Developer \(Kolkata, India\)) Tj
+/F1 9 Tf
+1 0 0 1 54 307 Tm
+(December 2021 - October 2024) Tj
+/F1 10 Tf
+1 0 0 1 54 295 Tm
+(- Projects: Orblinq, eZPharmacy, eZRX, SwiftSecurity, Crew Stay, MedNova.AI) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Length 2610 >>
+stream
+BT
+/F2 11 Tf
+1 0 0 1 54 748 Tm
+(SELECTED PROJECT EXPERIENCE \(PAGE 2 OF 2\)) Tj
+ET
+0.75 w 0.8 0.82 0.86 RG 54 739 m 558 739 l S
+BT
+/F2 10 Tf
+1 0 0 1 54 723 Tm
+(1. BrainStake Accounting Management \(Golang, MySQL, Goose, gocron\)) Tj
+/F1 10 Tf
+1 0 0 1 54 710 Tm
+(Accounting management backend supporting financial business workflows, Goose migrations, monthly gocron jobs, DB connection management, and notification integration.) Tj
+/F2 10 Tf
+1 0 0 1 54 694 Tm
+(2. AMAI - Online Learning Platform \(iVeri Payment Gateway | Stack: Confirm Config\)) Tj
+/F1 10 Tf
+1 0 0 1 54 681 Tm
+(Online learning platform supporting student registration, course enrollment, iVeri payment integration, verification, enrollment confirmation, and live-class access.) Tj
+/F2 10 Tf
+1 0 0 1 54 665 Tm
+(3. eSchools Management \(Golang - Confirm & Configure Actual Stack\)) Tj
+/F1 10 Tf
+1 0 0 1 54 652 Tm
+(Education management application. [Editable Placeholder for confirmed modules and contributions].) Tj
+/F2 10 Tf
+1 0 0 1 54 636 Tm
+(4. Orblinq \(Golang, PostgreSQL\) - B2B E-commerce) Tj
+/F1 10 Tf
+1 0 0 1 54 623 Tm
+(B2B platform for customized corporate bulk orders: backend API development, product management, order tracking, RBAC functionalities, and database operations.) Tj
+/F2 10 Tf
+1 0 0 1 54 607 Tm
+(5. eZPharmacy \(Golang, GraphQL, PostgreSQL\) - Healthcare Technology) Tj
+/F1 10 Tf
+1 0 0 1 54 594 Tm
+(Connects doctors, patients, and pharmacists: GraphQL APIs, prescription workflows, medical history management, and communication functionalities.) Tj
+/F2 10 Tf
+1 0 0 1 54 578 Tm
+(6. eZRX \(Golang, GraphQL\) - Pharmaceutical Distribution) Tj
+/F1 10 Tf
+1 0 0 1 54 565 Tm
+(Supply-chain operations platform: GraphQL APIs, inventory management, order processing, and collaboration within a 10-member development team.) Tj
+/F2 10 Tf
+1 0 0 1 54 549 Tm
+(7. SwiftSecurity \(Golang, MongoDB, Microservices\) - Cybersecurity) Tj
+/F1 10 Tf
+1 0 0 1 54 536 Tm
+(Threat detection and security response platform: microservice development, backend optimization, latency reduction, and reliability improvements.) Tj
+/F2 10 Tf
+1 0 0 1 54 520 Tm
+(8. Crew Stay \(Node.js, Express.js, MongoDB\) - Travel & Hospitality) Tj
+/F1 10 Tf
+1 0 0 1 54 507 Tm
+(Property booking platform: property search, booking APIs, user management, and database structure.) Tj
+/F2 10 Tf
+1 0 0 1 54 491 Tm
+(9. MedNova.AI \(Python, Ollama, Vector Databases\) - Artificial Intelligence) Tj
+/F1 10 Tf
+1 0 0 1 54 478 Tm
+(AI healthcare assistant: AI model integration, Ollama integration, vector database integration, semantic search, and intelligent Q&A workflows.) Tj
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000003733 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+6395
+%%EOF
