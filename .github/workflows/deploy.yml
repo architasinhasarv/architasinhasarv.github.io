@@ -34,6 +34,14 @@ jobs:
 
       - name: Build
         run: npm run build
+      
+      - name: Build
+        run: npm run build
+        env:
+          VITE_GITHUB_USERNAME: ${{ secrets.VITE_GITHUB_USERNAME }}
+          VITE_LINKEDIN_URL: ${{ secrets.VITE_LINKEDIN_URL }}
+          VITE_CONTACT_PHONE: ${{ secrets.VITE_CONTACT_PHONE }}
+          VITE_SITE_URL: ${{ secrets.VITE_SITE_URL }}
 
       - name: Upload Build
         uses: actions/upload-pages-artifact@v3
